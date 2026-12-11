@@ -56,6 +56,7 @@ const PRODUCT_IMAGE_MAP = [
   { keys: ['disposable-sheet','protective-bed-sheet'], img: 'disposable-sheet.jpg' },
   { keys: ['surgical-drape','drapes'], img: 'patient-transfer-nurse.jpg' },
   { keys: ['pe-laminated','pe-underpad'], img: 'pe-underpad.jpg' },
+  { keys: ['surgical-glove','glove'], img: 'surgical-gloves.jpg' },
   { keys: ['iso','certification','quality'], img: 'about-lab.jpg' },
   { keys: ['medica','trade-show','exhibition'], img: 'banner-4.jpg' },
   { keys: ['market-trends','market-forecast'], img: 'banner-3.jpg' },
